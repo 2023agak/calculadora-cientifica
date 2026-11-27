@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Calculadora Científica</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <main class="calculator">
+
+    <!-- Decoración superior -->
+    <div class="decorations">
+      <span>✦</span>
+      <span>♡</span>
+      <span>✦</span>
+    </div>
+
+    <!-- PANTALLA -->
+    <section class="display-panel">
+
+      <div class="mode">
+        MODO: GRADOS (DEG)
+      </div>
+
+      <div id="expression" class="expression"></div>
+
+      <div id="display" class="display">
+        0
+      </div>
+
+    </section>
+
+    <!-- Referencias de colores -->
+    <div class="legend">
+
+      <span>
+        <i class="dot trig"></i>
+        Trig/Log
+      </span>
+
+      <span>
+        <i class="dot algebra"></i>
+        Álgebra
+      </span>
+
+      <span>
+        <i class="dot operator"></i>
+        Operador
+      </span>
+
+      <span>
+        <i class="dot control"></i>
+        Control
+      </span>
+
+    </div>
+
+
+    <!-- TECLADO -->
+    <section class="keypad">
+
+      <!-- Fila 1 -->
+      <button class="key scientific trig" data-action="sin">
+        sin
+      </button>
+
+      <button class="key scientific trig" data-action="cos">
+        cos
+      </button>
+
+      <button class="key scientific trig" data-action="tan">
+        tan
+      </button>
+
+      <button class="key scientific trig" data-action="ln">
+        ln
+      </button>
+
+      <button class="key scientific trig" data-action="log">
+        log
+      </button>
+
+
+      <!-- Fila 2 -->
+      <button class="key scientific algebra" data-action="square">
+        x²
+      </button>
+
+      <button class="key scientific algebra" data-action="power">
+        xʸ
+      </button>
+
+      <button class="key scientific algebra" data-action="sqrt">
+        √
+      </button>
+
+      <button class="key parenthesis" data-action="leftParen">
+        (
+      </button>
+
+      <button class="key parenthesis" data-action="rightParen">
+        )
+      </button>
+
+
+      <!-- Fila 3 -->
+      <button class="key scientific algebra" data-action="pi">
+        π
+      </button>
+
+      <button class="key scientific algebra" data-action="e">
+        e
+      </button>
+
+      <button class="key scientific algebra" data-action="factorial">
+        !
+      </button>
+
+      <button class="key backspace" data-action="backspace">
+        ⌫
+      </button>
+
+      <button class="key clear" data-action="clear">
+        AC
+      </button>
+
+
+      <!-- Fila 4 -->
+      <button class="key number" data-value="7">
+        7
+      </button>
+
+      <button class="key number" data-value="8">
+        8
+      </button>
+
+      <button class="key number" data-value="9">
+        9
+      </button>
+
+      <button class="key operator" data-action="multiply">
+        ×
+      </button>
+
+      <button class="key operator" data-action="divide">
+        ÷
+      </button>
+
+
+      <!-- Fila 5 -->
+      <button class="key number" data-value="4">
+        4
+      </button>
+
+      <button class="key number" data-value="5">
+        5
+      </button>
+
+      <button class="key number" data-value="6">
+        6
+      </button>
+
+      <button class="key operator" data-action="add">
+        +
+      </button>
+
+      <button class="key operator" data-action="subtract">
+        −
+      </button>
+
+
+      <!-- Fila 6 -->
+      <button class="key number" data-value="1">
+        1
+      </button>
+
+      <button class="key number" data-value="2">
+        2
+      </button>
+
+      <button class="key number" data-value="3">
+        3
+      </button>
+
+      <button class="key operator" data-action="percent">
+        %
+      </button>
+
+      <button class="key ans" data-action="ans">
+        ANS
+      </button>
+
+
+      <!-- Fila 7 -->
+      <button class="key number zero" data-value="0">
+        0
+      </button>
+
+      <button class="key number" data-value=".">
+        .
+      </button>
+
+      <button class="key empty">
+      </button>
+
+      <button class="key equals" data-action="equals">
+        =
+      </button>
+
+    </section>
+
+
+    <p id="status" class="status">
+      Lista para calcular ♡
+    </p>
+
+  </main>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
